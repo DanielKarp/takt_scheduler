@@ -1,0 +1,89 @@
+routes:
+  - start_time: "05:58"
+    end_time: "21:58"
+    frequency: 30
+    route_name: "Caltrain Local"
+    route_direction: "NB"
+    add:
+      - "04:43"
+      - "05:08"
+      - "07:53"
+      - "14:53"
+      - "22:30"
+      - "23:30"
+    remove:
+      - "07:58"
+      - "14:58"
+
+  - start_time: "07:43"
+    end_time: "23:43"
+    frequency: 30
+    route_name: "Caltrain Local"
+    route_direction: "SB"
+    add:
+      - "06:12"
+      - "06:52"
+      - "08:14"
+      - "16:14"
+      - "00:13"
+      - "00:42"
+      - "01:23"
+    remove:
+      - "08:13"
+      - "16:13"
+
+  - start_time: "05:43"
+    end_time: "08:43"
+    frequency: 60
+    route_name: "Caltrain Limited"
+    route_direction: "NB"
+    route_version: "AM"
+
+  - start_time: "15:43"
+    end_time: "18:43"
+    frequency: 60
+    route_name: "Caltrain Limited"
+    route_direction: "NB"
+    route_version: "PM"
+
+  - start_time: "07:58"
+    end_time: "09:58"
+    frequency: 60
+    route_name: "Caltrain Limited"
+    route_direction: "SB"
+    route_version: "AM"
+
+  - start_time: "16:58"
+    end_time: "19:58"
+    frequency: 60
+    route_name: "Caltrain Limited"
+    route_direction: "SB"
+    route_version: "PM"
+
+  - start_time: "06:22"
+    end_time: "08:22"
+    frequency: 60
+    route_name: "Caltrain Express"
+    route_direction: "NB"
+    route_version: "AM"
+
+  - start_time: "15:22"
+    end_time: "18:22"
+    frequency: 60
+    route_name: "Caltrain Express"
+    route_direction: "NB"
+    route_version: "PM"
+
+  - start_time: "07:20"
+    end_time: "09:20"
+    frequency: 60
+    route_name: "Caltrain Express"
+    route_direction: "SB"
+    route_version: "AM"
+
+  - start_time: "16:20"
+    end_time: "19:20"
+    frequency: 60
+    route_name: "Caltrain Express"
+    route_direction: "SB"
+    route_version: "PM"
