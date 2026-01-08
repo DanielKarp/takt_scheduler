@@ -87,3 +87,10 @@ routes:
     route_name: "Caltrain Express"
     route_direction: "SB"
     route_version: "PM"
+
+individual_routes:
+  # - route_name: "X"
+  #   route_direction: "NB"
+  #   departures:
+  #     - "09:15"
+  #     - "10:30"
